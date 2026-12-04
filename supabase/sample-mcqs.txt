@@ -1,0 +1,699 @@
+Q: What is the capital of Pakistan?
+A) Karachi
+B) Lahore
+C) Islamabad
+D) Peshawar
+Answer: C
+
+Q: Which planet is known as the Red Planet?
+A) Venus
+B) Mars
+C) Jupiter
+D) Saturn
+Answer: B
+
+Q: What is 12 x 8?
+A) 96
+B) 86
+C) 108
+D) 92
+Answer: A
+
+Q: Which gas do plants absorb from the air?
+A) Oxygen
+B) Nitrogen
+C) Hydrogen
+D) Carbon dioxide
+Answer: D
+
+Q: What does HTML stand for?
+A) Hyper Text Markup Language
+B) High Text Machine Language
+C) Hyperlink Tool Markup Language
+D) Home Text Making Language
+Answer: A
+
+Q: How many continents are there in the world?
+A) 5
+B) 6
+C) 7
+D) 8
+Answer: C
+
+Q: What is the largest ocean on Earth?
+A) Atlantic Ocean
+B) Indian Ocean
+C) Arctic Ocean
+D) Pacific Ocean
+Answer: D
+
+Q: Which is the smallest prime number?
+A) 0
+B) 1
+C) 2
+D) 3
+Answer: C
+
+Q: Who is known as the father of computers?
+A) Charles Babbage
+B) Alan Turing
+C) Bill Gates
+D) Thomas Edison
+Answer: A
+
+Q: What is the boiling point of water at sea level?
+A) 90°C
+B) 100°C
+C) 110°C
+D) 120°C
+Answer: B
+
+Q: Which language is primarily used to style web pages?
+A) Python
+B) Java
+C) CSS
+D) SQL
+Answer: C
+
+Q: What is the square root of 144?
+A) 10
+B) 11
+C) 12
+D) 14
+Answer: C
+
+Q: Which organ pumps blood through the human body?
+A) Lungs
+B) Heart
+C) Liver
+D) Kidney
+Answer: B
+
+Q: How many bits are in one byte?
+A) 4
+B) 8
+C) 16
+D) 32
+Answer: B
+
+Q: What is the national language of Pakistan?
+A) Punjabi
+B) English
+C) Sindhi
+D) Urdu
+Answer: D
+
+Q: Which is the longest river in the world?
+A) Nile
+B) Amazon
+C) Indus
+D) Yangtze
+Answer: A
+
+Q: What is 15% of 200?
+A) 20
+B) 25
+C) 30
+D) 35
+Answer: C
+
+Q: Which device is used to enter text into a computer?
+A) Monitor
+B) Keyboard
+C) Printer
+D) Speaker
+Answer: B
+
+Q: What is the chemical symbol for gold?
+A) Go
+B) Gd
+C) Ag
+D) Au
+Answer: D
+
+Q: In which year did Pakistan gain independence?
+A) 1945
+B) 1947
+C) 1950
+D) 1956
+Answer: B
+
+Q: What is the largest planet in our solar system?
+A) Earth
+B) Saturn
+C) Jupiter
+D) Neptune
+Answer: C
+
+Q: What is 25 + 37?
+A) 52
+B) 62
+C) 63
+D) 72
+Answer: B
+
+Q: Which vitamin do we get from sunlight?
+A) Vitamin A
+B) Vitamin B
+C) Vitamin C
+D) Vitamin D
+Answer: D
+
+Q: What does CPU stand for?
+A) Central Processing Unit
+B) Computer Personal Unit
+C) Central Program Utility
+D) Control Processing Unit
+Answer: A
+
+Q: Which is the highest mountain in Pakistan?
+A) Nanga Parbat
+B) K2
+C) Tirich Mir
+D) Rakaposhi
+Answer: B
+
+Q: How many sides does a hexagon have?
+A) 5
+B) 6
+C) 7
+D) 8
+Answer: B
+
+Q: What is the freezing point of water?
+A) 0°C
+B) 10°C
+C) -10°C
+D) 32°C
+Answer: A
+
+Q: Who wrote the national anthem of Pakistan?
+A) Allama Iqbal
+B) Faiz Ahmed Faiz
+C) Hafeez Jalandhari
+D) Ahmed Faraz
+Answer: C
+
+Q: Which of these is an input device?
+A) Printer
+B) Mouse
+C) Monitor
+D) Speaker
+Answer: B
+
+Q: What is 9 squared?
+A) 18
+B) 72
+C) 81
+D) 99
+Answer: C
+
+Q: Which gas do humans need to breathe in to survive?
+A) Carbon dioxide
+B) Oxygen
+C) Nitrogen
+D) Helium
+Answer: B
+
+Q: What is the capital of Japan?
+A) Seoul
+B) Beijing
+C) Bangkok
+D) Tokyo
+Answer: D
+
+Q: How many days are there in a leap year?
+A) 364
+B) 365
+C) 366
+D) 367
+Answer: C
+
+Q: Which part of the plant makes food using sunlight?
+A) Root
+B) Stem
+C) Leaf
+D) Flower
+Answer: C
+
+Q: What does RAM stand for?
+A) Random Access Memory
+B) Read Access Memory
+C) Rapid Action Memory
+D) Run All Memory
+Answer: A
+
+Q: Who is the founder of Pakistan?
+A) Allama Iqbal
+B) Muhammad Ali Jinnah
+C) Liaquat Ali Khan
+D) Sir Syed Ahmad Khan
+Answer: B
+
+Q: What is 100 divided by 4?
+A) 20
+B) 25
+C) 30
+D) 40
+Answer: B
+
+Q: Which is the fastest land animal?
+A) Lion
+B) Horse
+C) Cheetah
+D) Leopard
+Answer: C
+
+Q: What is the hardest natural substance?
+A) Gold
+B) Iron
+C) Diamond
+D) Quartz
+Answer: C
+
+Q: Which keyboard shortcut is used to copy text?
+A) Ctrl + V
+B) Ctrl + C
+C) Ctrl + X
+D) Ctrl + Z
+Answer: B
+
+Q: Which city is known as the City of Lights in Pakistan?
+A) Lahore
+B) Karachi
+C) Quetta
+D) Multan
+Answer: B
+
+Q: What is the value of Pi up to two decimal places?
+A) 3.12
+B) 3.14
+C) 3.16
+D) 3.41
+Answer: B
+
+Q: How many bones are in an adult human body?
+A) 196
+B) 206
+C) 216
+D) 226
+Answer: B
+
+Q: Which planet is closest to the Sun?
+A) Venus
+B) Earth
+C) Mercury
+D) Mars
+Answer: C
+
+Q: What is the full form of URL?
+A) Uniform Resource Locator
+B) Universal Resource Link
+C) Uniform Read Locator
+D) United Resource Link
+Answer: A
+
+Q: Which river is the longest in Pakistan?
+A) Jhelum
+B) Chenab
+C) Ravi
+D) Indus
+Answer: D
+
+Q: What is 7 x 7?
+A) 42
+B) 47
+C) 49
+D) 56
+Answer: C
+
+Q: Which is the largest desert in the world (hot desert)?
+A) Thar
+B) Gobi
+C) Sahara
+D) Kalahari
+Answer: C
+
+Q: Which blood cells fight infection?
+A) Red blood cells
+B) White blood cells
+C) Platelets
+D) Plasma
+Answer: B
+
+Q: Which company developed the Windows operating system?
+A) Apple
+B) Google
+C) Microsoft
+D) IBM
+Answer: C
+
+Q: Who is known as the Poet of the East?
+A) Ghalib
+B) Allama Iqbal
+C) Faiz Ahmed Faiz
+D) Mir Taqi Mir
+Answer: B
+
+Q: What is the perimeter of a square with side 5 cm?
+A) 10 cm
+B) 15 cm
+C) 20 cm
+D) 25 cm
+Answer: C
+
+Q: What is the main source of energy for the Earth?
+A) Moon
+B) Sun
+C) Wind
+D) Coal
+Answer: B
+
+Q: What is the capital of Australia?
+A) Sydney
+B) Melbourne
+C) Canberra
+D) Perth
+Answer: C
+
+Q: Which of these is a programming language?
+A) HTTP
+B) Python
+C) HTML
+D) URL
+Answer: B
+
+Q: How many provinces does Pakistan have?
+A) 3
+B) 4
+C) 5
+D) 6
+Answer: B
+
+Q: What is 1000 minus 375?
+A) 525
+B) 625
+C) 635
+D) 725
+Answer: B
+
+Q: Which animal is known as the Ship of the Desert?
+A) Horse
+B) Camel
+C) Donkey
+D) Elephant
+Answer: B
+
+Q: What is H2O commonly known as?
+A) Salt
+B) Water
+C) Hydrogen
+D) Oxygen
+Answer: B
+
+Q: What is the brain of the computer?
+A) Monitor
+B) Hard disk
+C) CPU
+D) Keyboard
+Answer: C
+
+Q: In which city is the Badshahi Mosque located?
+A) Islamabad
+B) Karachi
+C) Lahore
+D) Peshawar
+Answer: C
+
+Q: How many minutes are there in 3 hours?
+A) 120
+B) 150
+C) 180
+D) 200
+Answer: C
+
+Q: Which is the largest mammal in the world?
+A) Elephant
+B) Blue whale
+C) Giraffe
+D) Shark
+Answer: B
+
+Q: What is the currency of Japan?
+A) Yuan
+B) Won
+C) Yen
+D) Ringgit
+Answer: C
+
+Q: Which storage device has no moving parts?
+A) Hard disk drive
+B) Floppy disk
+C) Solid state drive
+D) CD-ROM
+Answer: C
+
+Q: What is the national flower of Pakistan?
+A) Rose
+B) Jasmine
+C) Tulip
+D) Sunflower
+Answer: B
+
+Q: What is the next prime number after 7?
+A) 9
+B) 10
+C) 11
+D) 13
+Answer: C
+
+Q: Which force pulls objects towards the Earth?
+A) Magnetism
+B) Friction
+C) Gravity
+D) Pressure
+Answer: C
+
+Q: Which is the smallest continent by area?
+A) Europe
+B) Antarctica
+C) Australia
+D) South America
+Answer: C
+
+Q: What does "www" stand for in a website address?
+A) World Wide Web
+B) World Web Wide
+C) Wide World Web
+D) Web World Wide
+Answer: A
+
+Q: What is the national sport of Pakistan?
+A) Cricket
+B) Squash
+C) Field hockey
+D) Football
+Answer: C
+
+Q: What is 3/4 written as a percentage?
+A) 34%
+B) 60%
+C) 75%
+D) 80%
+Answer: C
+
+Q: Which organ helps us breathe?
+A) Heart
+B) Lungs
+C) Stomach
+D) Kidneys
+Answer: B
+
+Q: Which country has the largest population in the world?
+A) USA
+B) Russia
+C) India
+D) Brazil
+Answer: C
+
+Q: Which key is used to delete the character to the left of the cursor?
+A) Delete
+B) Backspace
+C) Shift
+D) Enter
+Answer: B
+
+Q: Which is the national animal of Pakistan?
+A) Snow leopard
+B) Markhor
+C) Lion
+D) Ibex
+Answer: B
+
+Q: What is the area of a rectangle 6 m long and 4 m wide?
+A) 10 m²
+B) 20 m²
+C) 24 m²
+D) 28 m²
+Answer: C
+
+Q: What is the center of an atom called?
+A) Electron
+B) Proton
+C) Nucleus
+D) Neutron
+Answer: C
+
+Q: Which is the largest country in the world by area?
+A) Canada
+B) China
+C) USA
+D) Russia
+Answer: D
+
+Q: Which file extension is used for a Microsoft Word document?
+A) .xlsx
+B) .pptx
+C) .docx
+D) .pdf
+Answer: C
+
+Q: In which city is the Quaid-e-Azam's Mausoleum (Mazar-e-Quaid)?
+A) Lahore
+B) Karachi
+C) Islamabad
+D) Ziarat
+Answer: B
+
+Q: What is 2 to the power of 5?
+A) 10
+B) 16
+C) 25
+D) 32
+Answer: D
+
+Q: Which instrument is used to measure temperature?
+A) Barometer
+B) Thermometer
+C) Speedometer
+D) Ammeter
+Answer: B
+
+Q: Which ocean lies to the south of Pakistan?
+A) Atlantic
+B) Pacific
+C) Indian
+D) Arctic
+Answer: C
+
+Q: What is the shortcut to paste copied text?
+A) Ctrl + P
+B) Ctrl + V
+C) Ctrl + S
+D) Ctrl + A
+Answer: B
+
+Q: Which is the national bird of Pakistan?
+A) Peacock
+B) Eagle
+C) Chukar partridge
+D) Sparrow
+Answer: C
+
+Q: How many degrees are in a right angle?
+A) 45
+B) 90
+C) 180
+D) 360
+Answer: B
+
+Q: What do bees collect from flowers to make honey?
+A) Pollen
+B) Nectar
+C) Seeds
+D) Leaves
+Answer: B
+
+Q: Which continent is Egypt in?
+A) Asia
+B) Europe
+C) Africa
+D) South America
+Answer: C
+
+Q: What is the name of Google's web browser?
+A) Firefox
+B) Safari
+C) Edge
+D) Chrome
+Answer: D
+
+Q: Which mountain range is in the north of Pakistan?
+A) Alps
+B) Andes
+C) Karakoram
+D) Rockies
+Answer: C
+
+Q: What is the average of 10, 20 and 30?
+A) 15
+B) 20
+C) 25
+D) 30
+Answer: B
+
+Q: What is the process of water turning into vapour called?
+A) Condensation
+B) Freezing
+C) Evaporation
+D) Melting
+Answer: C
+
+Q: Which is the capital of the United Kingdom?
+A) Paris
+B) London
+C) Dublin
+D) Edinburgh
+Answer: B
+
+Q: What does "AI" stand for in technology?
+A) Automatic Internet
+B) Artificial Intelligence
+C) Advanced Interface
+D) Applied Information
+Answer: B
+
+Q: Which is the provincial capital of Balochistan?
+A) Gwadar
+B) Quetta
+C) Turbat
+D) Sibi
+Answer: B
+
+Q: What is 0.5 written as a fraction?
+A) 1/5
+B) 1/4
+C) 1/2
+D) 5/1
+Answer: C
+
+Q: How many legs does an insect have?
+A) 4
+B) 6
+C) 8
+D) 10
+Answer: B
+
+Q: Which is the most spoken native language in the world?
+A) English
+B) Spanish
+C) Hindi
+D) Mandarin Chinese
+Answer: D
+
+Q: Which of these is an operating system?
+A) Google
+B) Linux
+C) Oracle
+D) Intel
+Answer: B

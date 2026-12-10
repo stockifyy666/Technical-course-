@@ -1,0 +1,727 @@
+Q: What is a financial market?
+A) A government office that prints money
+B) A marketplace where individuals and institutions buy and sell financial assets
+C) A place where only fruits and vegetables are sold
+D) A bank that only gives loans
+Answer: B
+
+Q: In a financial market, buyers represent which force?
+A) Demand
+B) Supply
+C) Inflation
+D) Interest
+Answer: A
+
+Q: In a financial market, sellers represent which force?
+A) Demand
+B) Trend
+C) Volume
+D) Supply
+Answer: D
+
+Q: Where is the price of an asset set?
+A) In the market, where buyers and sellers agree
+B) By the chart software
+C) By the company's CEO only
+D) By the central bank every morning
+Answer: A
+
+Q: Which of these is NOT listed as a financial asset traded in financial markets?
+A) Shares
+B) Gold
+C) Crypto
+D) Real estate rent receipts
+Answer: D
+
+Q: What is traded in the stock market?
+A) Currencies
+B) Company shares
+C) Crude oil
+D) Government loans only
+Answer: B
+
+Q: What is traded in the forex market?
+A) Bonds
+B) Currencies
+C) Company shares
+D) Wheat
+Answer: B
+
+Q: What is traded in the crypto market?
+A) Government debt
+B) Ownership shares of listed companies
+C) Digital currencies and crypto assets
+D) Raw materials
+Answer: C
+
+Q: What is traded in the commodities market?
+A) Digital coins
+B) Currency pairs
+C) Raw materials and primary products
+D) Company shares
+Answer: C
+
+Q: The bond market deals mainly in:
+A) Loans / debt
+B) Raw materials
+C) Currency pairs
+D) Digital currencies
+Answer: A
+
+Q: Which of these is an example of a cryptocurrency?
+A) Bitcoin (BTC)
+B) Crude oil
+C) EUR/USD
+D) PSX
+Answer: A
+
+Q: What are the trading hours of the crypto market?
+A) Only on weekends
+B) 9 am to 5 pm, Monday to Friday
+C) 24 hours a day, 5 days a week
+D) 24/7 — it never closes
+Answer: D
+
+Q: What are the trading hours of the forex market?
+A) Only on Saturdays and Sundays
+B) Only 8 hours a day
+C) 24 hours a day, 5 days a week
+D) 24/7 including weekends
+Answer: C
+
+Q: PSX is the stock exchange of which country?
+A) USA
+B) India
+C) Japan
+D) Pakistan
+Answer: D
+
+Q: When you buy a share of a company, you become:
+A) A lender to the company
+B) A part-owner of the company
+C) An employee of the company
+D) A customer of the company
+Answer: B
+
+Q: In forex, currencies are always traded in:
+A) Pairs
+B) Single units
+C) Groups of three
+D) Baskets of ten
+Answer: A
+
+Q: A bond is best described as:
+A) A share of ownership in a company
+B) A raw material like gold
+C) An IOU where you lend money and get paid back with interest
+D) A digital coin
+Answer: C
+
+Q: Which of these is an example of a commodity?
+A) GBP/USD
+B) Gold
+C) NASDAQ
+D) Ethereum
+Answer: B
+
+Q: Which chart joins closing prices with a simple line?
+A) Candlestick chart
+B) Heikin Ashi chart
+C) Bar of volume
+D) Line chart
+Answer: D
+
+Q: In a candlestick chart, a green candle usually means:
+A) Volume was zero
+B) The market was closed
+C) Price went up
+D) Price went down
+Answer: C
+
+Q: In a candlestick chart, a red candle usually means:
+A) The market opened late
+B) Price went up
+C) Price did not change
+D) Price went down
+Answer: D
+
+Q: The thin lines above and below a candle's body are called:
+A) Bodies
+B) Wicks (shadows)
+C) Bars
+D) Trendlines
+Answer: B
+
+Q: What does a time frame represent on a chart?
+A) The colour of each candle
+B) How much time each candle represents
+C) The number of traders online
+D) The price of the share
+Answer: B
+
+Q: TradingView and Investing.com are platforms mainly used for:
+A) Opening a bank account
+B) Paying utility bills
+C) Global markets
+D) PSX only
+Answer: C
+
+Q: In Dow Theory, an uptrend is made of:
+A) Equal highs and equal lows
+B) Higher highs and lower lows
+C) Higher highs and higher lows
+D) Lower highs and lower lows
+Answer: C
+
+Q: In Dow Theory, a downtrend is made of:
+A) Equal highs and lower lows
+B) Lower highs and higher lows
+C) Lower highs and lower lows
+D) Higher highs and higher lows
+Answer: C
+
+Q: A sideways market means price:
+A) Moves in a range between two levels
+B) Keeps making new highs
+C) Keeps making new lows
+D) Does not move at all
+Answer: A
+
+Q: What does "HH" stand for in Dow Theory?
+A) High Hold
+B) Heavy Hold
+C) Higher High
+D) Half High
+Answer: C
+
+Q: What does "LL" stand for in Dow Theory?
+A) Level Line
+B) Long Line
+C) Last Low
+D) Lower Low
+Answer: D
+
+Q: How many basic assumptions of technical analysis are taught in Chapter 2?
+A) 2
+B) 3
+C) 4
+D) 5
+Answer: B
+
+Q: Which of the following is one of the basic assumptions of technical analysis?
+A) Trends never continue
+B) News is never reflected in price
+C) Prices move completely randomly
+D) History tends to repeat itself
+Answer: D
+
+Q: Which trading style uses 1 Min, 5 Min and 15 Min time frames?
+A) Long term
+B) Swing
+C) Intraday
+D) Scalping
+Answer: D
+
+Q: Which trading style holds trades for months to years?
+A) Scalping
+B) Intraday
+C) Swing
+D) Long term
+Answer: D
+
+Q: Which chart type is described as the simplest and great for beginners?
+A) Heikin Ashi chart
+B) Renko chart
+C) Line chart
+D) Candlestick chart
+Answer: C
+
+Q: On a trading chart, the bars at the bottom usually show:
+A) The broker's fees
+B) Volume — how much was traded
+C) The time zone
+D) The number of candles
+Answer: B
+
+Q: Which of these is an example of a forex currency pair?
+A) EUR/USD
+B) Gold/Wheat
+C) BTC/ETH
+D) PSX/KSE
+Answer: A
+
+Q: NYSE and NASDAQ are stock exchanges located in:
+A) Japan
+B) USA
+C) United Kingdom
+D) Pakistan
+Answer: B
+
+Q: Which of these platforms is listed for the Pakistan stock market (PSX)?
+A) TradingView
+B) Investing.com
+C) SCS Trade
+D) NASDAQ
+Answer: C
+
+Q: The crypto market has which of these features?
+A) It is controlled by a central bank
+B) It runs on blockchain and has no central bank
+C) It only trades gold
+D) It closes every weekend
+Answer: B
+
+Q: Which four prices does a single candlestick show?
+A) Buy, Sell, Profit, Loss
+B) Open, High, Low, Close
+C) High, Low, Average, Volume
+D) Open, Close, Volume, Time
+Answer: B
+
+Q: What does the body of a candlestick represent?
+A) The time of day
+B) The total volume traded
+C) The distance between the open and the close
+D) The highest and lowest price
+Answer: C
+
+Q: What do the wicks (shadows) of a candle show?
+A) The opening price only
+B) The trading volume
+C) The highest and lowest price reached
+D) The average price
+Answer: C
+
+Q: In a bullish (green) candle, where is the closing price?
+A) At the bottom of the body
+B) At the top of the body
+C) At the bottom of the lower wick
+D) At the top of the upper wick
+Answer: B
+
+Q: In a bearish (red) candle, where is the opening price?
+A) In the middle of the body
+B) At the bottom of the body
+C) At the bottom of the lower wick
+D) At the top of the body
+Answer: D
+
+Q: What does "Heikin Ashi" mean in Japanese?
+A) Fast candle
+B) Red and green
+C) Average bar
+D) Strong trend
+Answer: C
+
+Q: What is the main purpose of a Heikin Ashi chart?
+A) To show exact open and close prices
+B) To smooth the chart and filter out market noise so trends are easier to see
+C) To show only volume
+D) To display currency pairs
+Answer: B
+
+Q: What is the main disadvantage (con) of a line chart?
+A) It hides the high, low and open prices
+B) It is very hard to read
+C) It only works for crypto
+D) It shows too many colours
+Answer: A
+
+Q: Which trading style opens and closes positions within the same day?
+A) Position investing
+B) Intraday
+C) Long term
+D) Swing
+Answer: B
+
+Q: Which time frames are typically used for intraday trading?
+A) 1 Month and 1 Year
+B) 4 Hour, 1 Day, 1 Week
+C) 15 Min, 30 Min, 1 Hour
+D) 1 Day, 1 Week, 1 Month
+Answer: C
+
+Q: Swing traders usually hold a trade for:
+A) Many years
+B) A few seconds
+C) A few minutes
+D) A few days to weeks
+Answer: D
+
+Q: Which time frames are typically used for swing trading?
+A) 1 Min, 5 Min, 15 Min
+B) 1 Second only
+C) 4 Hour, 1 Day, 1 Week
+D) 15 Min, 30 Min, 1 Hour
+Answer: C
+
+Q: Which time frames are typically used for long-term investing?
+A) 15 Min, 30 Min, 1 Hour
+B) 5 Min and 4 Hour
+C) 1 Min, 5 Min, 15 Min
+D) 1 Day, 1 Week, 1 Month
+Answer: D
+
+Q: On a chart's top toolbar, which of these would you normally find?
+A) Symbol, time frame, chart type and indicators
+B) Only the drawing tools
+C) News headlines only
+D) Your bank balance
+Answer: A
+
+Q: On a chart's side toolbar, what do you usually find?
+A) Account settings
+B) The order book
+C) Drawing tools — lines, shapes, text, measure
+D) Symbol search only
+Answer: C
+
+Q: Which two drawing tools are recommended to learn first?
+A) Brush and eraser
+B) Text and emoji tools
+C) Trendline and horizontal-line tools
+D) Fibonacci and Gann fan
+Answer: C
+
+Q: Chart toolbars are best defined as:
+A) A trading style
+B) A type of candlestick
+C) A group of tools that give rapid access to chart settings and features
+D) A list of company shares
+Answer: C
+
+Q: What is a financial market platform?
+A) A government regulator
+B) A type of bond
+C) Online tools or software used to analyze, track and trade in financial markets
+D) A railway platform near the stock exchange
+Answer: C
+
+Q: Who borrows money in the bond market?
+A) Only individual investors
+B) Governments and corporations
+C) Crypto miners
+D) Forex brokers
+Answer: B
+
+Q: What does an investor receive in return for buying a bond?
+A) Interest or other agreed returns
+B) Ownership of the company
+C) Free shares every month
+D) Digital coins
+Answer: A
+
+Q: In the commodities market, what does "Spot" trading mean?
+A) Trade only on weekends
+B) Trade only currencies
+C) Agree on a price for a later date
+D) Buy and deliver now
+Answer: D
+
+Q: In the commodities market, what does "Futures" trading mean?
+A) Buy and deliver immediately
+B) Agree on a price now for delivery later
+C) Trade only crypto
+D) Trade without any price
+Answer: B
+
+Q: Which of these is an example of a bond named in the course?
+A) Pakistan Investment Bonds
+B) Solana bonds
+C) NASDAQ bonds
+D) Wheat bonds
+Answer: A
+
+Q: Dow Theory is mainly used to identify:
+A) The company's profit
+B) The exact price tomorrow
+C) The broker's commission
+D) The overall trend of the market
+Answer: D
+
+Q: Another simple name used for an uptrend in Dow Theory is:
+A) Flat line
+B) Ladder down
+C) Ladder up
+D) Range box
+Answer: C
+
+Q: What does "Market discounts everything" mean?
+A) Shares are always sold at a discount
+B) Prices never react to news
+C) All news, earnings and emotions are already reflected in the price
+D) The market gives discounts on weekends
+Answer: C
+
+Q: Why does "history tend to repeat itself" in technical analysis?
+A) Because people react the same way to fear and greed, so chart patterns appear again and again
+B) Because companies repeat the same products
+C) Because the stock exchange repeats yesterday's prices
+D) Because charts are copied from old books
+Answer: A
+
+Q: The assumption "Price moves in trends until it changes" means:
+A) A trend usually continues until a clear signal shows it has reversed
+B) Trends change every single day
+C) Prices never trend
+D) Trends only exist in crypto
+Answer: A
+
+Q: Which market is described as being "like a money-changer shop at the airport, but worldwide and online"?
+A) Forex market
+B) Commodities market
+C) Bond market
+D) Stock market
+Answer: A
+
+Q: Which market is described in simple words as "things that come from the earth or farms"?
+A) Commodities market
+B) Stock market
+C) Crypto market
+D) Forex market
+Answer: A
+
+Q: In the Line Chart in Action example, what overall direction does the line show?
+A) No direction
+B) A downtrend
+C) A sideways range
+D) An uptrend
+Answer: D
+
+Q: Which three cryptocurrencies are given as examples in the course?
+A) EUR, GBP, JPY
+B) PSX, NYSE, NASDAQ
+C) Gold, Silver, Oil
+D) BTC, ETH, SOL
+Answer: D
+
+Q: The Heikin Ashi chart is best used for:
+A) Reading news
+B) Spotting and riding trends
+C) Finding the exact closing price
+D) Calculating company profit
+Answer: B
+
+Q: In an uptrend on a Heikin Ashi chart, you usually see:
+A) Mostly red candles with long upper wicks
+B) Mostly green candles with few lower wicks
+C) Only doji candles
+D) No candles at all
+Answer: B
+
+Q: A trader wants to trade Bitcoin on a Sunday. Which statement is correct?
+A) Possible only through the PSX
+B) Possible, the crypto market is open 24/7
+C) Not possible, crypto closes on weekends
+D) Possible only through the bond market
+Answer: B
+
+Q: A trader wants to trade EUR/USD on a Saturday. Which statement is correct?
+A) Possible, forex is open 24/7
+B) Not possible, forex trades 24 hours a day but only 5 days a week
+C) Possible only on the NYSE
+D) Possible only on weekends
+Answer: B
+
+Q: A candle opens at 100, goes up to 110, drops to 95 and closes at 105. What type of candle is this?
+A) Bearish (red), because the low is below the open
+B) It cannot be a candle
+C) Bullish (green), because it closed above the open
+D) Bearish (red), because the high is above the close
+Answer: C
+
+Q: A candle opens at 120, reaches a high of 125, a low of 110 and closes at 112. What is the size of its body?
+A) 10
+B) 8
+C) 5
+D) 15
+Answer: B
+
+Q: A candle has open 50, high 58, low 47 and close 55. How long is its upper wick?
+A) 3
+B) 11
+C) 5
+D) 8
+Answer: A
+
+Q: A candle has open 80, high 84, low 70 and close 76. How long is its lower wick?
+A) 6
+B) 4
+C) 14
+D) 10
+Answer: A
+
+Q: Price makes these swing points in order: 100 (low), 120 (high), 110 (low), 135 (high), 125 (low). Which trend is this?
+A) Downtrend
+B) Uptrend
+C) Sideways
+D) No trend can be identified
+Answer: B
+
+Q: Price makes these swing points in order: 150 (high), 130 (low), 140 (high), 120 (low), 132 (high). Which trend is this?
+A) Sideways
+B) Uptrend
+C) Downtrend
+D) Ladder up
+Answer: C
+
+Q: Price keeps rising to 200 and falling to 180 again and again for several weeks. According to Dow Theory, the market is:
+A) About to close
+B) In an uptrend
+C) In a downtrend
+D) Moving sideways in a range
+Answer: D
+
+Q: In an uptrend, price makes a new high but the next low falls below the previous higher low. What does this suggest?
+A) The market has become sideways forever
+B) The uptrend is getting stronger
+C) The uptrend structure is broken and the trend may be changing
+D) Nothing, lows do not matter
+Answer: C
+
+Q: A trader opens a trade at 10:00 am and closes it at 2:30 pm on the same day, mainly using the 30-minute chart. What is their trading style?
+A) Scalping
+B) Intraday
+C) Swing
+D) Long term
+Answer: B
+
+Q: A trader holds a stock for about two weeks and makes decisions on the 4-hour and daily charts. What is their trading style?
+A) Long term
+B) Swing
+C) Intraday
+D) Scalping
+Answer: B
+
+Q: A trader enters and exits trades within a few minutes using the 1-minute and 5-minute charts. What is their style?
+A) Position
+B) Long term
+C) Swing
+D) Scalping
+Answer: D
+
+Q: Which time frame appears in BOTH the scalping and intraday time frame lists?
+A) 4 Hour
+B) 1 Hour
+C) 15 Min
+D) 1 Min
+Answer: C
+
+Q: Which time frame appears in BOTH the swing and long-term time frame lists (besides 1 Week)?
+A) 1 Hour
+B) 4 Hour
+C) 1 Day
+D) 1 Month
+Answer: C
+
+Q: A trader wants to see exact open, high, low and close prices AND the overall trend. Which chart is the best choice?
+A) Line chart
+B) Candlestick chart
+C) Heikin Ashi chart
+D) Volume bars only
+Answer: B
+
+Q: Why might a trader avoid using Heikin Ashi prices for setting an exact entry price?
+A) Heikin Ashi candles are always red
+B) Heikin Ashi prices are averages, not the exact traded prices
+C) Heikin Ashi shows only closing prices
+D) Heikin Ashi only works for forex
+Answer: B
+
+Q: You see the same data drawn as a candlestick chart and a Heikin Ashi chart. What difference will you notice?
+A) Heikin Ashi has more mixed colours and more noise
+B) Heikin Ashi has no wicks at all
+C) There is no difference
+D) Heikin Ashi shows longer runs of the same colour and looks smoother
+Answer: D
+
+Q: A company announces excellent profits, but the share price barely moves. Which assumption best explains this?
+A) Line charts hide the open price
+B) Price moves in trends until it changes
+C) History tends to repeat itself
+D) Market discounts everything — the good news was already in the price
+Answer: D
+
+Q: A trader notices a chart pattern that formed in 2015 and appears again in 2024 with a similar result. Which assumption does this support?
+A) Forex trades 5 days a week
+B) Price never trends
+C) History tends to repeat itself
+D) Market discounts everything
+Answer: C
+
+Q: A stock has made higher highs and higher lows for 3 months with no clear reversal signal. Based on the third assumption, what should a technical analyst expect?
+A) Trends always reverse after 3 months
+B) The trend will most likely continue until a clear signal shows it has reversed
+C) The price must fall tomorrow
+D) The chart should be ignored
+Answer: B
+
+Q: Which statement about the five types of financial markets is TRUE?
+A) Forex is used to buy company shares
+B) Commodities include gold, silver, crude oil, natural gas and wheat
+C) Bonds are digital currencies
+D) Crypto is traded only on PSX
+Answer: B
+
+Q: Which statement is FALSE?
+A) Stock investors become part-owners of the company
+B) Forex trades currencies in pairs
+C) Bond investors become part-owners of the company
+D) Crypto runs on blockchain
+Answer: C
+
+Q: An investor wants to lend money to the government and receive a fixed return. Which market should they use?
+A) Bond market
+B) Commodities market
+C) Crypto market
+D) Forex market
+Answer: A
+
+Q: An investor wants to own a small piece of a company listed in Pakistan. Where should they trade?
+A) Forex market
+B) Crypto market
+C) NASDAQ bond market
+D) PSX stock market
+Answer: D
+
+Q: A wheat buyer agrees today to purchase wheat at a fixed price for delivery in three months. Which type of trade is this?
+A) Spot
+B) Futures
+C) Forex
+D) Scalping
+Answer: B
+
+Q: Why is a line chart drawn using closing prices only, instead of all four prices?
+A) Because the closing price is the only price recorded
+B) To keep the chart clean and simple to read, though it hides the open, high and low
+C) Because open prices are always the same as close prices
+D) Because line charts are only for crypto
+Answer: B
+
+Q: A bullish candle has open 200 and close 210, and its lowest price was 200. What can you say about its lower wick?
+A) It is 10 points long
+B) The candle must be bearish
+C) There is no lower wick, because the low equals the open
+D) It is 200 points long
+Answer: C
+
+Q: On the candlestick chart, a trader wants to draw a line connecting the higher lows of an uptrend. Which tool should they use?
+A) Trendline tool
+B) Text tool
+C) Symbol search
+D) Indicators button
+Answer: A
+
+Q: A trader wants to switch a chart from candlestick to Heikin Ashi. Where would they normally do this?
+A) The volume bars
+B) Side bar drawing tools
+C) The Type (chart type) option on the top toolbar
+D) The measure tool
+Answer: C
+
+Q: Which combination is correct?
+A) Crypto: 24/7 — Forex: 24 hours, 5 days a week
+B) Crypto: 24/5 — Forex: 24/7
+C) Crypto: 9 to 5 — Forex: 24/7
+D) Both close on weekdays
+Answer: A

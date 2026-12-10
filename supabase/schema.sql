@@ -54,3 +54,5 @@ create trigger on_auth_user_created after insert on auth.users
 -- MAKE YOURSELF ADMIN:
 -- 1) Supabase Dashboard -> Authentication -> Users -> Add user (your email + password, auto-confirm)
 -- 2) Run:  update public.profiles set role = 'admin', full_name = 'Instructor' where email = 'you@example.com';
+
+-- Written questions: also run supabase/migration-written-questions.sql

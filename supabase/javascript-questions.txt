@@ -1,0 +1,942 @@
+Q: Which keyword declares a variable whose value cannot be reassigned?
+A) static
+B) var
+C) let
+D) const
+Answer: D
+
+Q: Which keyword declares a block-scoped variable that CAN be reassigned?
+A) var
+B) const
+C) define
+D) let
+Answer: D
+
+Q: Which keyword declares a function-scoped variable (the old way)?
+A) var
+B) const
+C) let
+D) block
+Answer: A
+
+Q: Which of these is a valid JavaScript variable name?
+A) 2total
+B) my-total
+C) _total
+D) let
+Answer: C
+
+Q: Which of these variable names is NOT allowed?
+A) 1stName
+B) first_name
+C) $price
+D) firstName
+Answer: A
+
+Q: Are JavaScript variable names case-sensitive (is "age" different from "Age")?
+A) Only for const variables
+B) Only inside functions
+C) No, they are the same variable
+D) Yes, they are two different variables
+Answer: D
+
+Q: What is the value of a variable declared with let but not assigned anything?
+A) 0
+B) "" (empty string)
+C) undefined
+D) null
+Answer: C
+
+Q: What does let x = 10; x = 20; console.log(x); print?
+A) 10
+B) undefined
+C) TypeError
+D) 20
+Answer: D
+
+Q: What happens with const y = 5; y = 6;?
+A) y becomes 6
+B) TypeError: Assignment to constant variable
+C) y stays 5 silently
+D) SyntaxError on the first line
+Answer: B
+
+Q: Which naming style is most common for JavaScript variables?
+A) Using spaces, e.g. total price
+B) camelCase, e.g. totalPrice
+C) kebab-case, e.g. total-price
+D) Starting with a number, e.g. 1price
+Answer: B
+
+Q: What is "scope" in JavaScript?
+A) The part of the code where a variable can be accessed
+B) The value stored in a variable
+C) The data type of a variable
+D) The size of a variable in memory
+Answer: A
+
+Q: A variable declared outside of all functions and blocks has which scope?
+A) Block scope
+B) Global scope
+C) Function scope only
+D) No scope
+Answer: B
+
+Q: A variable declared with let inside { } curly braces has which scope?
+A) Global scope
+B) Block scope
+C) Function scope
+D) Module scope only
+Answer: B
+
+Q: A variable declared with var inside a function can be used:
+A) Nowhere, var is not allowed in functions
+B) Only inside the if block where it was written
+C) Anywhere in the whole program
+D) Anywhere inside that function
+Answer: D
+
+Q: What does console.log(a); let a = 3; do?
+A) Prints undefined
+B) Prints 3
+C) Prints null
+D) Throws ReferenceError (temporal dead zone)
+Answer: D
+
+Q: What does console.log(b); var b = 3; print?
+A) undefined
+B) ReferenceError
+C) null
+D) 3
+Answer: A
+
+Q: What is "hoisting"?
+A) Code runs from bottom to top
+B) Declarations are moved to the top of their scope before code runs
+C) Variables are deleted after use
+D) Strings are converted to numbers
+Answer: B
+
+Q: What does this print? if (true) { let m = 1; } console.log(m);
+A) null
+B) 1
+C) ReferenceError: m is not defined
+D) undefined
+Answer: C
+
+Q: What does this print? if (true) { var n = 1; } console.log(n);
+A) undefined
+B) null
+C) ReferenceError
+D) 1
+Answer: D
+
+Q: What does this print? let x = 1; { let x = 2; } console.log(x);
+A) undefined
+B) 2
+C) 1
+D) ReferenceError
+Answer: C
+
+Q: What does this print? let x = 1; { x = 2; } console.log(x);
+A) 2
+B) ReferenceError
+C) 1
+D) undefined
+Answer: A
+
+Q: What does this print? let a = 5; let a = 6;
+A) undefined
+B) a stays 5
+C) SyntaxError: Identifier 'a' has already been declared
+D) a becomes 6
+Answer: C
+
+Q: What does this print? var a = 5; var a = 6; console.log(a);
+A) 5
+B) undefined
+C) 6
+D) SyntaxError
+Answer: C
+
+Q: What does this print? const obj = { n: 1 }; obj.n = 2; console.log(obj.n);
+A) undefined
+B) TypeError
+C) 2
+D) 1
+Answer: C
+
+Q: Why can you change a property of an object declared with const?
+A) You cannot, it always throws an error
+B) const only works with numbers
+C) const stops reassignment of the variable, not changes inside the object
+D) Objects ignore const completely
+Answer: C
+
+Q: What does this print? function f() { var z = 9; } f(); console.log(typeof z);
+A) 9
+B) "undefined"
+C) "number"
+D) ReferenceError
+Answer: B
+
+Q: What does "shadowing" mean?
+A) A variable is deleted automatically
+B) A variable is copied to the global scope
+C) An inner-scope variable has the same name as an outer one and hides it
+D) Two variables share one value
+Answer: C
+
+Q: What is a closure?
+A) A function that remembers variables from the scope where it was created
+B) A way to close the browser window
+C) A data type for objects
+D) A keyword to end a loop
+Answer: A
+
+Q: What does this print? for (var i = 0; i < 3; i++) {} console.log(i);
+A) 3
+B) 2
+C) undefined
+D) ReferenceError
+Answer: A
+
+Q: What does this print? for (let j = 0; j < 3; j++) {} console.log(j);
+A) 3
+B) 2
+C) undefined
+D) ReferenceError: j is not defined
+Answer: D
+
+Q: Which declaration MUST be given a value on the same line?
+A) var
+B) const
+C) let
+D) None of them need a value
+Answer: B
+
+Q: In non-strict mode, what happens with x = 10; when x was never declared?
+A) It creates a block-scoped variable
+B) Nothing happens
+C) It creates a global variable x
+D) It throws SyntaxError
+Answer: C
+
+Q: Which is the best default choice for declaring variables in modern JavaScript?
+A) let for everything, never const
+B) Never declare variables
+C) var for everything
+D) const, and let only when the value must change
+Answer: D
+
+Q: How many primitive data types does JavaScript have?
+A) 5
+B) 3
+C) 10
+D) 7
+Answer: D
+
+Q: Which of these is NOT a primitive data type?
+A) Object
+B) Symbol
+C) String
+D) Boolean
+Answer: A
+
+Q: Which operator tells you the type of a value?
+A) typeOf()
+B) type
+C) instanceof
+D) typeof
+Answer: D
+
+Q: What does typeof "hello" return?
+A) "string"
+B) "text"
+C) "char"
+D) "String"
+Answer: A
+
+Q: What does typeof 42 return?
+A) "float"
+B) "number"
+C) "integer"
+D) "int"
+Answer: B
+
+Q: What does typeof true return?
+A) "bool"
+B) "boolean"
+C) "true"
+D) "string"
+Answer: B
+
+Q: What does typeof undefined return?
+A) "empty"
+B) "object"
+C) "undefined"
+D) "null"
+Answer: C
+
+Q: What does typeof null return?
+A) "empty"
+B) "object"
+C) "undefined"
+D) "null"
+Answer: B
+
+Q: What does typeof [1, 2, 3] return?
+A) "object"
+B) "number"
+C) "list"
+D) "array"
+Answer: A
+
+Q: What does typeof function() {} return?
+A) "undefined"
+B) "function"
+C) "method"
+D) "object"
+Answer: B
+
+Q: What does typeof 10n return?
+A) "integer"
+B) "number"
+C) "long"
+D) "bigint"
+Answer: D
+
+Q: What does typeof NaN return?
+A) "undefined"
+B) "NaN"
+C) "number"
+D) "string"
+Answer: C
+
+Q: What does NaN stand for?
+A) Null as Number
+B) Number and Null
+C) Not a Number
+D) New and Null
+Answer: C
+
+Q: Which value means "intentionally empty" and is assigned by the programmer?
+A) null
+B) NaN
+C) undefined
+D) 0
+Answer: A
+
+Q: Which of these is a correct way to write a string?
+A) 'Hello', "Hello" or `Hello`
+B) <Hello>
+C) Only 'Hello'
+D) Only "Hello"
+Answer: A
+
+Q: Which string type allows ${variable} inside it?
+A) Double quotes "..."
+B) Single quotes '...'
+C) Template literal with backticks `...`
+D) None of them
+Answer: C
+
+Q: What does let name = "Ali"; console.log(`Hi ${name}`); print?
+A) Hi Ali
+B) Error
+C) Hi ${name}
+D) Hi name
+Answer: A
+
+Q: Which method checks whether a value is an array?
+A) Array.isArray(value)
+B) Array.type(value)
+C) value.isArray
+D) typeof value === "array"
+Answer: A
+
+Q: What is the result of "5" + 3?
+A) 8
+B) "8"
+C) NaN
+D) "53"
+Answer: D
+
+Q: What is the result of "5" - 3?
+A) NaN
+B) 2
+C) "2"
+D) "53"
+Answer: B
+
+Q: What is the result of "5" * "2"?
+A) 10
+B) "10"
+C) "52"
+D) NaN
+Answer: A
+
+Q: What is the result of "abc" * 2?
+A) "abcabc"
+B) 0
+C) TypeError
+D) NaN
+Answer: D
+
+Q: What does Number("42") return?
+A) "42"
+B) NaN
+C) undefined
+D) 42
+Answer: D
+
+Q: What does Number("12px") return?
+A) 0
+B) 12
+C) NaN
+D) "12"
+Answer: C
+
+Q: What does parseInt("12px") return?
+A) 0
+B) 12
+C) "12"
+D) NaN
+Answer: B
+
+Q: What does String(100) return?
+A) NaN
+B) undefined
+C) "100"
+D) 100
+Answer: C
+
+Q: Which of these values is falsy?
+A) []
+B) "0"
+C) 0
+D) "false"
+Answer: C
+
+Q: Which of these values is truthy?
+A) null
+B) "hello"
+C) ""
+D) NaN
+Answer: B
+
+Q: What does Boolean([]) return?
+A) TypeError
+B) true
+C) false
+D) undefined
+Answer: B
+
+Q: What is the result of 0.1 + 0.2 === 0.3?
+A) false
+B) NaN
+C) true
+D) TypeError
+Answer: A
+
+Q: What does "Ali".length return?
+A) undefined
+B) 3
+C) 4
+D) 2
+Answer: B
+
+Q: What does 10 / 0 return in JavaScript?
+A) Infinity
+B) 0
+C) NaN
+D) Error
+Answer: A
+
+Q: Primitive values are copied by value. What does this print? let a = 5; let b = a; b = 10; console.log(a);
+A) undefined
+B) 5
+C) 15
+D) 10
+Answer: B
+
+Q: Objects are copied by reference. What does this print? let p = { x: 1 }; let q = p; q.x = 9; console.log(p.x);
+A) 1
+B) 9
+C) TypeError
+D) undefined
+Answer: B
+
+Q: Which operator is the assignment operator?
+A) ==
+B) =>
+C) =
+D) ===
+Answer: C
+
+Q: What is x after let x = 10; x += 5;?
+A) 15
+B) 105
+C) 5
+D) 50
+Answer: A
+
+Q: What is x after let x = 10; x -= 3;?
+A) 13
+B) 7
+C) -7
+D) 3
+Answer: B
+
+Q: What is x after let x = 4; x *= 3;?
+A) 7
+B) 1
+C) 12
+D) 43
+Answer: C
+
+Q: What is x after let x = 20; x /= 4;?
+A) 24
+B) 16
+C) 5
+D) 80
+Answer: C
+
+Q: What is x after let x = 17; x %= 5;?
+A) 3
+B) 12
+C) 2
+D) 85
+Answer: C
+
+Q: What is x after let x = 2; x **= 3;?
+A) 5
+B) 6
+C) 8
+D) 9
+Answer: C
+
+Q: What is s after let s = "Hi"; s += " there";?
+A) "Hi"
+B) "Hi there"
+C) "there"
+D) NaN
+Answer: B
+
+Q: What is 10 % 3?
+A) 0
+B) 3.33
+C) 3
+D) 1
+Answer: D
+
+Q: Which operator returns the remainder of a division?
+A) /
+B) %
+C) mod
+D) //
+Answer: B
+
+Q: What is 2 ** 4?
+A) 24
+B) 6
+C) 16
+D) 8
+Answer: C
+
+Q: What is 2 + 3 * 4?
+A) 14
+B) 20
+C) 9
+D) 24
+Answer: A
+
+Q: What is (2 + 3) * 4?
+A) 14
+B) 9
+C) 24
+D) 20
+Answer: D
+
+Q: What is 7 / 2 in JavaScript?
+A) 3.0 as an integer only
+B) 4
+C) 3
+D) 3.5
+Answer: D
+
+Q: What does this print? let i = 5; console.log(i++);
+A) 6
+B) undefined
+C) 4
+D) 5
+Answer: D
+
+Q: What does this print? let i = 5; console.log(++i);
+A) 5
+B) 4
+C) undefined
+D) 6
+Answer: D
+
+Q: What is the value of k after let k = 5; k--;?
+A) 4
+B) 6
+C) 5
+D) -5
+Answer: A
+
+Q: What is the result of 5 == "5"?
+A) false
+B) undefined
+C) TypeError
+D) true
+Answer: D
+
+Q: What is the result of 5 === "5"?
+A) false
+B) TypeError
+C) true
+D) undefined
+Answer: A
+
+Q: What is the difference between == and ===?
+A) == converts types before comparing; === compares value and type with no conversion
+B) === converts types; == does not
+C) They are exactly the same
+D) == is for strings only; === is for numbers only
+Answer: A
+
+Q: What is the result of 10 != "10"?
+A) NaN
+B) TypeError
+C) false
+D) true
+Answer: C
+
+Q: What is the result of 10 !== "10"?
+A) false
+B) NaN
+C) true
+D) TypeError
+Answer: C
+
+Q: What is the result of null == undefined?
+A) false
+B) NaN
+C) TypeError
+D) true
+Answer: D
+
+Q: What is the result of null === undefined?
+A) false
+B) TypeError
+C) NaN
+D) true
+Answer: A
+
+Q: What is the result of NaN === NaN?
+A) TypeError
+B) false
+C) NaN
+D) true
+Answer: B
+
+Q: What is the result of "apple" < "banana"?
+A) TypeError
+B) true
+C) NaN
+D) false
+Answer: B
+
+Q: What is the result of "10" > 9?
+A) TypeError
+B) NaN
+C) false
+D) true
+Answer: D
+
+Q: What is the result of 7 >= 7?
+A) 7
+B) false
+C) undefined
+D) true
+Answer: D
+
+Q: What is the result of true && false?
+A) null
+B) false
+C) true
+D) undefined
+Answer: B
+
+Q: What is the result of true || false?
+A) undefined
+B) true
+C) null
+D) false
+Answer: B
+
+Q: What is the result of !true?
+A) undefined
+B) true
+C) 0
+D) false
+Answer: D
+
+Q: What is the result of !!"hello"?
+A) true
+B) false
+C) "hello"
+D) undefined
+Answer: A
+
+Q: What does "Ali" && "Sara" return?
+A) "Ali"
+B) false
+C) "Sara"
+D) true
+Answer: C
+
+Q: What does 0 || "default" return?
+A) 0
+B) true
+C) false
+D) "default"
+Answer: D
+
+Q: What does 0 ?? "default" return?
+A) 0
+B) "default"
+C) true
+D) null
+Answer: A
+
+Q: What does null ?? "guest" return?
+A) false
+B) undefined
+C) "guest"
+D) null
+Answer: C
+
+Q: What does true || false && false return (remember && runs before ||)?
+A) true
+B) false
+C) undefined
+D) TypeError
+Answer: A
+
+Q: When does the && operator stop early (short-circuit)?
+A) Only when both sides are numbers
+B) When the left side is truthy
+C) Never, it always checks both sides
+D) When the left side is falsy
+Answer: D
+
+Q: What does let age = 20; let r = age >= 18 ? "adult" : "minor"; give r?
+A) 20
+B) "adult"
+C) true
+D) "minor"
+Answer: B
+
+Q: What is the result of [] == false?
+A) true
+B) TypeError
+C) undefined
+D) false
+Answer: A
+
+Q: What is the result of "" == 0?
+A) false
+B) NaN
+C) TypeError
+D) true
+Answer: D
+
+Q: What is true + true in JavaScript?
+A) "truetrue"
+B) 2
+C) NaN
+D) true
+Answer: B
+
+Q: What is 1 + "2" + 3?
+A) "123"
+B) 15
+C) "33"
+D) 6
+Answer: A
+
+Q: What is 1 + 2 + "3"?
+A) "33"
+B) 6
+C) 15
+D) "123"
+Answer: A
+
+Q: What is the value of x after let x = 5; x += x++;?
+A) 10
+B) 11
+C) 6
+D) 12
+Answer: A
+
+W: Task 1 (Variables): Declare a const variable studentName with your name, a let variable age with your age, then increase age by 1 and print: "<name> will be <age> next year" using a template literal.
+Marks: 5
+Model: const studentName = "Ali";
+let age = 20;
+age = age + 1;
+console.log(`${studentName} will be ${age} next year`);
+
+W: Task 2 (Swap): Create two let variables a = 10 and b = 25. Swap their values (so a becomes 25 and b becomes 10) and print both before and after the swap.
+Marks: 5
+Model: let a = 10;
+let b = 25;
+console.log("Before:", a, b);
+let temp = a;
+a = b;
+b = temp;
+console.log("After:", a, b);
+
+W: Task 3 (Scope): Write a program with a global variable, a function with its own local variable, and an if block with a let variable. Print each one where it is accessible, and use try/catch to show that the block variable cannot be accessed outside the block.
+Marks: 5
+Model: let globalMsg = "I am global";
+function showScope() {
+  let localMsg = "I am local to the function";
+  console.log(globalMsg);
+  console.log(localMsg);
+  if (true) {
+    let blockMsg = "I am inside the block";
+    console.log(blockMsg);
+  }
+  try {
+    console.log(blockMsg);
+  } catch (err) {
+    console.log("Error:", err.message);
+  }
+}
+showScope();
+
+W: Task 4 (var vs let): Write two loops from 0 to 2, one using var i and one using let j. After each loop print the loop variable (use typeof for j so the program does not crash) and add a comment explaining the difference.
+Marks: 5
+Model: for (var i = 0; i < 3; i++) {}
+console.log("i after loop:", i); // 3, var is function/global scoped
+for (let j = 0; j < 3; j++) {}
+console.log("j after loop:", typeof j); // "undefined", let is block scoped
+
+W: Task 5 (Data types): Create one variable of each primitive type (string, number, boolean, undefined, null, bigint, symbol) and print each value together with its typeof result.
+Marks: 5
+Model: const values = ["hello", 42, true, undefined, null, 10n, Symbol("id")];
+for (const v of values) {
+  console.log(String(v), "->", typeof v);
+}
+
+W: Task 6 (Type conversion): Given let a = "50" and let b = 10, print the results of a + b, a - b, a * b and Number(a) + b. Then print the typeof of each result.
+Marks: 5
+Model: let a = "50";
+let b = 10;
+const r1 = a + b;
+const r2 = a - b;
+const r3 = a * b;
+const r4 = Number(a) + b;
+console.log(r1, typeof r1); // "5010" string
+console.log(r2, typeof r2); // 40 number
+console.log(r3, typeof r3); // 500 number
+console.log(r4, typeof r4); // 60 number
+
+W: Task 7 (Truthy/Falsy): Create an array with the values 0, "", "hello", null, 25, undefined, NaN, [] and {}. Loop over it and print each value followed by "truthy" or "falsy".
+Marks: 5
+Model: const items = [0, "", "hello", null, 25, undefined, NaN, [], {}];
+for (const item of items) {
+  console.log(item, item ? "truthy" : "falsy");
+}
+
+W: Task 8 (Arithmetic): Write a simple calculator: store two numbers x = 17 and y = 5 and print their sum, difference, product, quotient, remainder (%) and x to the power of y (**).
+Marks: 5
+Model: const x = 17;
+const y = 5;
+console.log("Sum:", x + y);
+console.log("Difference:", x - y);
+console.log("Product:", x * y);
+console.log("Quotient:", x / y);
+console.log("Remainder:", x % y);
+console.log("Power:", x ** y);
+
+W: Task 9 (Even/Odd): Using the % operator and a loop, print every number from 1 to 10 followed by "even" or "odd".
+Marks: 5
+Model: for (let n = 1; n <= 10; n++) {
+  if (n % 2 === 0) {
+    console.log(n, "even");
+  } else {
+    console.log(n, "odd");
+  }
+}
+
+W: Task 10 (Assignment operators): Start with let balance = 1000. Use +=, -=, *=, /= and %= one after another (add 500, withdraw 200, double it, divide by 4, then remainder by 300) and print the balance after every step.
+Marks: 5
+Model: let balance = 1000;
+balance += 500;
+console.log(balance); // 1500
+balance -= 200;
+console.log(balance); // 1300
+balance *= 2;
+console.log(balance); // 2600
+balance /= 4;
+console.log(balance); // 650
+balance %= 300;
+console.log(balance); // 50
+
+W: Task 11 (Comparison): Compare the values 10 and "10" using ==, ===, != and !==, and also compare null with undefined using == and ===. Print every result with a label.
+Marks: 5
+Model: console.log('10 == "10":', 10 == "10");     // true
+console.log('10 === "10":', 10 === "10");   // false
+console.log('10 != "10":', 10 != "10");     // false
+console.log('10 !== "10":', 10 !== "10");   // true
+console.log("null == undefined:", null == undefined);   // true
+console.log("null === undefined:", null === undefined); // false
+
+W: Task 12 (Grades): Store marks = 73 in a variable. Using comparison and logical operators, print "A" for 80 and above, "B" for 70 to 79, "C" for 50 to 69 and "Fail" below 50. Also print "Invalid marks" if marks are below 0 or above 100.
+Marks: 5
+Model: const marks = 73;
+if (marks < 0 || marks > 100) {
+  console.log("Invalid marks");
+} else if (marks >= 80) {
+  console.log("A");
+} else if (marks >= 70 && marks <= 79) {
+  console.log("B");
+} else if (marks >= 50 && marks <= 69) {
+  console.log("C");
+} else {
+  console.log("Fail");
+}
+
+W: Task 13 (Logical operators): A user can log in only if hasAccount is true AND (passwordCorrect is true OR usesFingerprint is true), and the account is NOT blocked. Write the variables and one if statement that prints "Login allowed" or "Login denied". Test it with at least two different sets of values.
+Marks: 5
+Model: function canLogin(hasAccount, passwordCorrect, usesFingerprint, isBlocked) {
+  if (hasAccount && (passwordCorrect || usesFingerprint) && !isBlocked) {
+    console.log("Login allowed");
+  } else {
+    console.log("Login denied");
+  }
+}
+canLogin(true, false, true, false);  // Login allowed
+canLogin(true, true, false, true);   // Login denied
+
+W: Task 14 (Ternary and ??): Write a program that stores let username = null and let score = 0. Use ?? to print "Guest" when username is missing, and show the difference between score || 50 and score ?? 50. Finally use the ternary operator to print "Passed" or "Failed" for score >= 50.
+Marks: 5
+Model: let username = null;
+let score = 0;
+console.log(username ?? "Guest");   // Guest
+console.log(score || 50);            // 50, because 0 is falsy
+console.log(score ?? 50);            // 0, because 0 is not null/undefined
+console.log(score >= 50 ? "Passed" : "Failed"); // Failed
+
+W: Task 15 (Increment): Start with let count = 5. Print the results of count++, then count, then ++count, then count--, then --count, and add a comment after each line with the value printed.
+Marks: 5
+Model: let count = 5;
+console.log(count++); // 5 (count is now 6)
+console.log(count);   // 6
+console.log(++count); // 7
+console.log(count--); // 7 (count is now 6)
+console.log(--count); // 5

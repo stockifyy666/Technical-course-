@@ -9,25 +9,32 @@ export default async function AdminHome() {
   const db = createAdminClient();
   const [{ count: students }, { count: questions }, { data: attempts }] = await Promise.all([
     db.from("profiles").select("*", { count: "exact", head: true }).eq("role", "student"),
-    db.from("questions").select("*", { count: "exact", head: true }),
-    db.from("attempts").select("score, total, status, completed_at, profiles(full_name)").order("completed_at", { ascending: false, nullsFirst: false }),
+    db.from("questions").select("*", { count: "exact", head: true }).neq("type", "written"),
+    db.from("attempts").select("id, score, total, status, written_status, completed_at, profiles(full_name)").order("completed_at", { ascending: false, nullsFirst: false }),
   ]);
   const done = (attempts ?? []).filter((a) => a.status === "completed");
   const avg = done.length ? Math.round(done.reduce((s, a) => s + (a.score! / a.total) * 100, 0) / done.length) : 0;
+  const toReview = done.filter((a) => a.written_status === "pending").length;
   const ready = (questions ?? 0) >= QUESTIONS_PER_TEST;
 
   return (
     <>
       <PageHeader title="Overview" sub="Your exam at a glance." />
+      {toReview > 0 && (
+        <div className="mb-6 rounded-2xl border border-cyan-400/30 bg-cyan-400/10 p-4 text-sm text-cyan-100">
+          {toReview} submission{toReview === 1 ? "" : "s"} waiting for you to check the written answers.{" "}
+          <Link href="/admin/results" className="font-semibold underline">Check now <LuArrowRight className="inline size-4" /></Link>
+        </div>
+      )}
       {!ready && (
         <div className="mb-6 rounded-2xl border border-amber-400/30 bg-amber-400/10 p-4 text-sm text-amber-100">
-          <LuTriangleAlert className="mr-1.5 inline size-4 -translate-y-px" />You have {questions ?? 0} questions. Add at least {QUESTIONS_PER_TEST} so students can start their test.{" "}
+          <LuTriangleAlert className="mr-1.5 inline size-4 -translate-y-px" />You have {questions ?? 0} MCQs. Add at least {QUESTIONS_PER_TEST} so students can start their test.{" "}
           <Link href="/admin/questions" className="font-semibold underline">Add MCQs <LuArrowRight className="inline size-4" /></Link>
         </div>
       )}
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         <StatCard label="Students" value={students ?? 0} accent="bg-violet-500" />
-        <StatCard label="Question bank" value={questions ?? 0} accent="bg-cyan-500" />
+        <StatCard label="MCQ bank" value={questions ?? 0} accent="bg-cyan-500" />
         <StatCard label="Completed" value={done.length} hint={`${(attempts?.length ?? 0) - done.length} in progress`} accent="bg-fuchsia-500" />
         <StatCard label="Average score" value={`${avg}%`} accent="bg-emerald-500" />
       </div>
